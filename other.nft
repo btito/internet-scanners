@@ -119,6 +119,10 @@ define other_v4 = {
 	150.129.10.54,
 	# neo.scanner.archiescan.com
 	5.255.127.230,
+	# selo.scanner.archiescan.com
+	5.255.119.83,
+	# Fowlguard [no PTR, User-Agent: Mozilla/5.0 (compatible; FowlguardBot/1.0; +https://fowlguard.com/bot)]
+	193.122.152.2,
 }
 
 define other_v6 = {

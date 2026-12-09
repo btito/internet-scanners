@@ -1,6 +1,7 @@
 # Synthient (synthient.com)
 # Does not identify via PTR!
 # User-Agent: Synthient-Research-Scanner/1.0
+# User-Agent: syn-research-scanner/1.0 (Internet measurement; the address contacting you serves an opt-out page on port 80; abuse@synthient.com)
 
 define synthient_v4 = {
     204.188.219.9,
@@ -42,6 +43,11 @@ define synthient_v4 = {
     208.98.38.223,
     208.98.38.229,
     208.98.38.234,
+    208.98.50.194,
+    208.98.50.195,
+    208.98.50.196,
+    208.98.50.197,
+    208.98.50.198,
     45.58.168.128,
     45.58.168.141,
     45.58.168.180,
