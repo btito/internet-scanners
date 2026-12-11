@@ -1,6 +1,8 @@
 # IP Lists of internet-wide scanning organizations
 List of IPs belonging to common internet-wide scanning organizations.
 
+## This is forked from https://github.com/OpenFilters/internet-scanners only to be able to genenrate combined cidr lists for Unifi dynamic lists
+
 The data is provided in the following formats:
 - nftables
 - cidr
