@@ -113,7 +113,9 @@ In addition, scanners from the following educational institutions are also inclu
 - Tsinghua University
 - TUD Dresden University of Technology
 - University of Applied Sciences Muenster
-- University of California
+- University of California, Los Angeles
+- University of California, San Diego
+- University of California, Santa Barbara
 - University of Maryland
 - University of Memphis
 - University of Michigan

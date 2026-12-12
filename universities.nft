@@ -30,8 +30,12 @@ define universities_v4 = {
 	131.159.24.205,
 	138.246.253.0/24,
 	139.162.29.117,
-	# University of California
+	# University of California, San Diego
 	169.228.66.212,
+	# University of California, Los Angeles
+	169.232.20.16/28,
+	# University of California, Santa Barbara
+	192.35.222.19,
 	# Stanford University
 	171.67.70.0/23,
 	# Ruhr University Bochum
@@ -205,8 +209,6 @@ define universities_v4 = {
 	148.72.152.210,
 	# Polytechnic University of Milan
 	131.175.55.101,
-	# University of California - Santa Barbara
-	192.35.222.19,
 	# Stony Brook University
 	130.245.42.162,
 }

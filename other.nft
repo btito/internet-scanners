@@ -123,6 +123,8 @@ define other_v4 = {
 	5.255.119.83,
 	# Fowlguard [no PTR, User-Agent: Mozilla/5.0 (compatible; FowlguardBot/1.0; +https://fowlguard.com/bot)]
 	193.122.152.2,
+	# "DNS research measurement" [no PTR, claims to be from Palo Alto Networks]
+	8.229.172.217,
 }
 
 define other_v6 = {
