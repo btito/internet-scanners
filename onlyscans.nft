@@ -6,10 +6,12 @@
 # Note: The Linode/DigitalOcean IPs appear to be temporary and change often. Reassigned IPs are removed on a best effort basis. The /24 is static.
 
 define onlyscans_v4 = {
-	134.209.218.118,
+	138.197.13.185,
 	138.68.7.3,
+	142.93.236.215,
 	159.223.3.153,
+	159.65.182.163,
 	165.22.206.203,
-	170.64.195.117,
+	168.144.168.161,
 	68.69.177.0/24,
 }
