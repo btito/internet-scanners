@@ -6,7 +6,7 @@ The data is provided in the following formats:
 - cidr
 - unifi (Dynamic Network List)
 
-**Combined lists**
+**Combined lists**\
 For setups where separating the lists by organization is not necessary and you wish to match all scanners at once, merged IP lists are now available:\
 CIDR (IPv4): [cidr/scanners_v4.txt](cidr/scanners_v4.txt)\
 CIDR (IPv6): [cidr/scanners_v6.txt](cidr/scanners_v6.txt)\
