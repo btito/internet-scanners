@@ -1,12 +1,20 @@
 # IP Lists of internet-wide scanning organizations
 List of IPs belonging to common internet-wide scanning organizations.
 
-## This is forked from https://github.com/OpenFilters/internet-scanners only to be able to generate combined cidr lists for Unifi dynamic lists
-
 The data is provided in the following formats:
 - nftables
 - cidr
-- combined for use with unifi dynamic network lists
+- unifi (Dynamic Network List)
+
+**Combined lists**\
+For setups where separating the lists by organization is not necessary and you wish to match all scanners at once, merged IP lists are now available:\
+CIDR (IPv4): [cidr/scanners_v4.txt](cidr/scanners_v4.txt)\
+CIDR (IPv6): [cidr/scanners_v6.txt](cidr/scanners_v6.txt)\
+\
+UniFi (IPv4): [unifi/scanners_v4.txt](unifi/scanners_v4.txt)\
+UniFi (IPv6): [unifi/scanners_v6.txt](unifi/scanners_v6.txt)\
+\
+nftables (IPv4 and IPv6): [scanners.nft](scanners.nft)
 
 List currently contains data for the following organizations:
 - 360 Quake (quake.360.net)
